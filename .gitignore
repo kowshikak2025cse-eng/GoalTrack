@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+GoalTrack_Frontend/node_modules/
+
+# Build output
+GoalTrack_Frontend/dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+GoalTrack_Frontend/.env
+GoalTrack_Frontend/.env.local
+GoalTrack_Frontend/.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
