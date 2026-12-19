@@ -25,7 +25,7 @@ app.use("/api/tasks", taskRoutes);
 // Serve frontend
 const frontendPath = path.join(__dirname, 'GoalTrack_Frontend', 'dist');
 app.use(express.static(frontendPath));
-app.get('*', (req, res) => {
+app.get('*path', (req, res) => {
     res.sendFile(path.join(frontendPath, 'index.html'));
 });
 
